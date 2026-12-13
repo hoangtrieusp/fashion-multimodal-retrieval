@@ -1,0 +1,92 @@
+{
+  "golden_image_ids": [
+    "01978c5e-5978-735f-a49d-e55dc4576cc3",
+    "01978c5e-22c8-712f-8b0c-cd4373b911d8",
+    "01978c5e-8c40-7f99-9935-b7ef18c01e2b",
+    "01978c5d-f7d0-7f4d-95b2-c6ac62fb26d7",
+    "01978c5d-c120-79d8-b9f9-91b101582463"
+  ],
+  "golden_text_queries": [
+    "jumpsuit màu be",
+    "áo kiểu trắng",
+    "đầm màu vàng kem",
+    "quần short xanh navy",
+    "áo thun màu hồng pastel"
+  ],
+  "benchmark_2vcpu": {
+    "silhouette_adapter": {
+      "disk_mb": 0.39,
+      "rss_delta_mb": 7.4,
+      "max_abs_diff": 0.0,
+      "mean_cos_parity": 1.0,
+      "p50_ms_2vcpu": 0.1,
+      "p95_ms_2vcpu": 0.1
+    },
+    "wise50_text_fp32": {
+      "disk_mb": 1077.14,
+      "rss_delta_mb": 1079.6,
+      "max_abs_diff": 0.0,
+      "mean_cos_parity": 1.0,
+      "p50_ms_2vcpu": 133.5,
+      "p95_ms_2vcpu": 166.0
+    },
+    "wise50_text_int8": {
+      "disk_mb": 269.99,
+      "rss_delta_mb": 281.0,
+      "max_abs_diff": 0.108048,
+      "mean_cos_parity": 0.968767,
+      "p50_ms_2vcpu": 101.9,
+      "p95_ms_2vcpu": 117.4
+    },
+    "wise50_vision_fp32": {
+      "disk_mb": 355.71,
+      "rss_delta_mb": 355.7,
+      "max_abs_diff": 0.0,
+      "mean_cos_parity": 1.0,
+      "p50_ms_2vcpu": 1289.2,
+      "p95_ms_2vcpu": 1381.5
+    },
+    "wise50_vision_int8": {
+      "disk_mb": 94.77,
+      "rss_delta_mb": 74.2,
+      "max_abs_diff": 0.137808,
+      "mean_cos_parity": 0.819004,
+      "p50_ms_2vcpu": 962.4,
+      "p95_ms_2vcpu": 1023.9
+    },
+    "moda_vision_fp32": {
+      "disk_mb": 354.5,
+      "rss_delta_mb": 353.8,
+      "max_abs_diff": 1e-06,
+      "mean_cos_parity": 1.0,
+      "p50_ms_2vcpu": 379.7,
+      "p95_ms_2vcpu": 415.6
+    },
+    "moda_vision_int8": {
+      "disk_mb": 89.7,
+      "rss_delta_mb": 80.5,
+      "max_abs_diff": 0.023075,
+      "mean_cos_parity": 0.986966,
+      "p50_ms_2vcpu": 287.1,
+      "p95_ms_2vcpu": 351.9
+    }
+  },
+  "quantization_accuracy_eval": {
+    "text_fp32": {
+      "suite_c_t2i_ndcg10": 0.6855
+    },
+    "text_int8": {
+      "suite_c_t2i_ndcg10": 0.5953
+    },
+    "vision_fp32": {
+      "sub60_var_r1": 0.8167,
+      "sub20_t3_r1": 0.55
+    },
+    "vision_int8": {
+      "sub60_var_r1": 0.2,
+      "sub20_t3_r1": 0.0
+    }
+  },
+  "catalog_parquet_mb": 8.21,
+  "elapsed_sec": 307.39
+}

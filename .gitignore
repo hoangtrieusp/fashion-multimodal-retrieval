@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/onnx/*.onnx
+artifacts/*.pt
+experiments/**/*.npz
+eval_data/degraded/
+eval_data/ood_images/

@@ -1,0 +1,2351 @@
+[
+  {
+    "experiment": "2B_wise_ft",
+    "name": "wise_ft_a50__studio_pad",
+    "alpha_zooclaw": 0.5,
+    "preprocess_mode": "studio_pad",
+    "elapsed_sec": 81.39,
+    "composite_score": 0.7111,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.5751,
+        "r5": 0.8891,
+        "r10": 0.9723,
+        "mrr10": 0.7113,
+        "phu_kien_r1": 0.7742,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.6818,
+            "r5": 0.9318,
+            "mrr10": 0.7865
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.5636,
+            "r5": 0.9455,
+            "mrr10": 0.7039
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5402,
+            "r5": 0.8736,
+            "mrr10": 0.6985
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.7209,
+            "r5": 0.9767,
+            "mrr10": 0.8357
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.7742,
+            "r5": 0.9677,
+            "mrr10": 0.8562
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.4364,
+            "r5": 0.7091,
+            "mrr10": 0.5698
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.5,
+            "r5": 0.8409,
+            "mrr10": 0.6463
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.5405,
+            "r5": 0.9189,
+            "mrr10": 0.6979
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.8667,
+        "var_r5": 0.9472,
+        "prod_r1": 0.875,
+        "mrr10": 0.899,
+        "drop_t3_vs_t1": 0.325,
+        "phu_kien_var_r1": 0.8889,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 1.0,
+            "var_r5": 1.0,
+            "prod_r1": 1.0,
+            "mrr10": 1.0
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.925,
+            "var_r5": 0.9833,
+            "prod_r1": 0.925,
+            "mrr10": 0.9475
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.675,
+            "var_r5": 0.8583,
+            "prod_r1": 0.7,
+            "mrr10": 0.7496
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.8667,
+            "prod_r1": 0.9111
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.7556
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.8222
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.9333
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.8889
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.8444
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.9333,
+            "prod_r1": 0.9556
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.8889
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.6866,
+        "ndcg10_hybrid_de": 0.6365,
+        "mrr10": 0.8313,
+        "r5_exact": 0.865,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.6328,
+            "ndcg10_hybrid_de": 0.6234,
+            "mrr10": 0.7642
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.7715,
+            "ndcg10_hybrid_de": 0.7218,
+            "mrr10": 0.8667
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.7744,
+            "ndcg10_hybrid_de": 0.7034,
+            "mrr10": 0.9396
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.6998,
+            "ndcg10_hybrid_de": 0.6296,
+            "mrr10": 0.8258
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.5546,
+            "ndcg10_hybrid_de": 0.5043,
+            "mrr10": 0.7602
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.4775,
+        "var_r5": 0.805,
+        "color_flip_r1": 0.5475,
+        "copy_trap_rate": 0.9925,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.5437,
+            "var_r5": 0.8398,
+            "color_flip_r1": 0.5922
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.4072,
+            "var_r5": 0.768,
+            "color_flip_r1": 0.5
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.9737,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.7244,
+          "cohen_d": 3.665
+        },
+        "text_ood": {
+          "auroc": 0.9922,
+          "fpr_at_95_tpr": 0.0667,
+          "tau_95_tpr": 0.0602,
+          "cohen_d": 3.8911
+        }
+      }
+    }
+  },
+  {
+    "experiment": "2B_wise_ft",
+    "name": "wise_ft_a75__studio_pad",
+    "alpha_zooclaw": 0.75,
+    "preprocess_mode": "studio_pad",
+    "elapsed_sec": 77.14,
+    "composite_score": 0.7088,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.552,
+        "r5": 0.8799,
+        "r10": 0.963,
+        "mrr10": 0.6919,
+        "phu_kien_r1": 0.7742,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.6591,
+            "r5": 0.8864,
+            "mrr10": 0.771
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.5091,
+            "r5": 0.8909,
+            "mrr10": 0.6625
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5287,
+            "r5": 0.8966,
+            "mrr10": 0.6818
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.6977,
+            "r5": 0.9767,
+            "mrr10": 0.8147
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.7742,
+            "r5": 0.9677,
+            "mrr10": 0.8616
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.4,
+            "r5": 0.6909,
+            "mrr10": 0.5418
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.4545,
+            "r5": 0.8636,
+            "mrr10": 0.6201
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.5405,
+            "r5": 0.9054,
+            "mrr10": 0.6905
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.8722,
+        "var_r5": 0.9444,
+        "prod_r1": 0.8778,
+        "mrr10": 0.9014,
+        "drop_t3_vs_t1": 0.2834,
+        "phu_kien_var_r1": 0.9111,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 0.9917,
+            "var_r5": 1.0,
+            "prod_r1": 0.9917,
+            "mrr10": 0.9958
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.9167,
+            "var_r5": 0.975,
+            "prod_r1": 0.9167,
+            "mrr10": 0.9412
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.7083,
+            "var_r5": 0.8583,
+            "prod_r1": 0.725,
+            "mrr10": 0.767
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.8667,
+            "prod_r1": 0.9111
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.7333
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.8444
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.9111
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.9111,
+            "prod_r1": 0.9111
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.8444
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.9333,
+            "prod_r1": 0.9556
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.9111,
+            "prod_r1": 0.9111
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.6842,
+        "ndcg10_hybrid_de": 0.6355,
+        "mrr10": 0.8202,
+        "r5_exact": 0.855,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.61,
+            "ndcg10_hybrid_de": 0.605,
+            "mrr10": 0.7442
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.7832,
+            "ndcg10_hybrid_de": 0.7224,
+            "mrr10": 0.8842
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.775,
+            "ndcg10_hybrid_de": 0.7195,
+            "mrr10": 0.9229
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.7033,
+            "ndcg10_hybrid_de": 0.6284,
+            "mrr10": 0.8208
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.5495,
+            "ndcg10_hybrid_de": 0.5023,
+            "mrr10": 0.729
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.4575,
+        "var_r5": 0.785,
+        "color_flip_r1": 0.525,
+        "copy_trap_rate": 0.995,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.5146,
+            "var_r5": 0.835,
+            "color_flip_r1": 0.568
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.3969,
+            "var_r5": 0.732,
+            "color_flip_r1": 0.4794
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.9735,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.747,
+          "cohen_d": 3.7587
+        },
+        "text_ood": {
+          "auroc": 0.9914,
+          "fpr_at_95_tpr": 0.0667,
+          "tau_95_tpr": 0.0549,
+          "cohen_d": 3.7794
+        }
+      }
+    }
+  },
+  {
+    "experiment": "2B_wise_ft",
+    "name": "wise_ft_a25__studio_pad",
+    "alpha_zooclaw": 0.25,
+    "preprocess_mode": "studio_pad",
+    "elapsed_sec": 83.96,
+    "composite_score": 0.7035,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.5843,
+        "r5": 0.9076,
+        "r10": 0.9677,
+        "mrr10": 0.719,
+        "phu_kien_r1": 0.8065,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.6818,
+            "r5": 0.9318,
+            "mrr10": 0.7913
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.5455,
+            "r5": 0.9091,
+            "mrr10": 0.6903
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5747,
+            "r5": 0.9425,
+            "mrr10": 0.7187
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.7209,
+            "r5": 0.9767,
+            "mrr10": 0.8359
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.8065,
+            "r5": 0.9677,
+            "mrr10": 0.8723
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.4182,
+            "r5": 0.7636,
+            "mrr10": 0.5679
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.5,
+            "r5": 0.8409,
+            "mrr10": 0.6464
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.5676,
+            "r5": 0.9324,
+            "mrr10": 0.7211
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.85,
+        "var_r5": 0.9444,
+        "prod_r1": 0.8583,
+        "mrr10": 0.8893,
+        "drop_t3_vs_t1": 0.375,
+        "phu_kien_var_r1": 0.9111,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 1.0,
+            "var_r5": 1.0,
+            "prod_r1": 0.9917,
+            "mrr10": 1.0
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.925,
+            "var_r5": 0.9833,
+            "prod_r1": 0.9167,
+            "mrr10": 0.9475
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.625,
+            "var_r5": 0.85,
+            "prod_r1": 0.6667,
+            "mrr10": 0.7204
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.8889
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.7333
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.7556,
+            "prod_r1": 0.8444
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.8667,
+            "prod_r1": 0.9111
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.9111,
+            "prod_r1": 0.8889
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.8444
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.9111,
+            "prod_r1": 0.9333
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.8222
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.687,
+        "ndcg10_hybrid_de": 0.6334,
+        "mrr10": 0.8265,
+        "r5_exact": 0.845,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.631,
+            "ndcg10_hybrid_de": 0.6234,
+            "mrr10": 0.7377
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.7621,
+            "ndcg10_hybrid_de": 0.7256,
+            "mrr10": 0.8411
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.7763,
+            "ndcg10_hybrid_de": 0.6988,
+            "mrr10": 0.9521
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.7016,
+            "ndcg10_hybrid_de": 0.6262,
+            "mrr10": 0.8302
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.5641,
+            "ndcg10_hybrid_de": 0.493,
+            "mrr10": 0.7712
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.4825,
+        "var_r5": 0.8075,
+        "color_flip_r1": 0.5525,
+        "copy_trap_rate": 0.9925,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.5583,
+            "var_r5": 0.8544,
+            "color_flip_r1": 0.6068
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.4021,
+            "var_r5": 0.7577,
+            "color_flip_r1": 0.4948
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.9732,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.7009,
+          "cohen_d": 3.4496
+        },
+        "text_ood": {
+          "auroc": 0.9928,
+          "fpr_at_95_tpr": 0.05,
+          "tau_95_tpr": 0.0683,
+          "cohen_d": 3.9436
+        }
+      }
+    }
+  },
+  {
+    "experiment": "R1_baseline",
+    "name": "zooclaw_fashionsiglip2__studio_pad",
+    "backbone": "zooclaw_fashionsiglip2",
+    "preprocess_mode": "studio_pad",
+    "composite_score": 0.703,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.5289,
+        "r5": 0.8568,
+        "r10": 0.963,
+        "mrr10": 0.6709,
+        "phu_kien_r1": 0.8065,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.5909,
+            "r5": 0.8864,
+            "mrr10": 0.7357
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.4545,
+            "r5": 0.8364,
+            "mrr10": 0.6108
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5172,
+            "r5": 0.8851,
+            "mrr10": 0.6615
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.7209,
+            "r5": 0.9535,
+            "mrr10": 0.8155
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.8065,
+            "r5": 0.9677,
+            "mrr10": 0.8777
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.4,
+            "r5": 0.6909,
+            "mrr10": 0.543
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.4545,
+            "r5": 0.8182,
+            "mrr10": 0.608
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.473,
+            "r5": 0.8649,
+            "mrr10": 0.6497
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.8778,
+        "var_r5": 0.95,
+        "prod_r1": 0.8833,
+        "mrr10": 0.9055,
+        "drop_t3_vs_t1": 0.2834,
+        "phu_kien_var_r1": 0.9333,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 0.9917,
+            "var_r5": 1.0,
+            "prod_r1": 0.9917,
+            "mrr10": 0.9958
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.9333,
+            "var_r5": 0.975,
+            "prod_r1": 0.925,
+            "mrr10": 0.9517
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.7083,
+            "var_r5": 0.875,
+            "prod_r1": 0.7333,
+            "mrr10": 0.7691
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.9333,
+            "prod_r1": 0.9556
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.7556,
+            "prod_r1": 0.7333
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.8444
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.9111
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.9333,
+            "prod_r1": 0.9333
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.8444
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.9333,
+            "prod_r1": 0.9556
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.8889
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.6829,
+        "ndcg10_hybrid_de": 0.6264,
+        "mrr10": 0.8072,
+        "r5_exact": 0.835,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.5934,
+            "ndcg10_hybrid_de": 0.5937,
+            "mrr10": 0.6919
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.782,
+            "ndcg10_hybrid_de": 0.7253,
+            "mrr10": 0.855
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.7731,
+            "ndcg10_hybrid_de": 0.7046,
+            "mrr10": 0.9342
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.7044,
+            "ndcg10_hybrid_de": 0.6236,
+            "mrr10": 0.8229
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.5617,
+            "ndcg10_hybrid_de": 0.4847,
+            "mrr10": 0.7318
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.4325,
+        "var_r5": 0.7575,
+        "color_flip_r1": 0.495,
+        "copy_trap_rate": 0.995,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.4854,
+            "var_r5": 0.8204,
+            "color_flip_r1": 0.5388
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.3763,
+            "var_r5": 0.6907,
+            "color_flip_r1": 0.4485
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.974,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.7648,
+          "cohen_d": 3.7881
+        },
+        "text_ood": {
+          "auroc": 0.9878,
+          "fpr_at_95_tpr": 0.0833,
+          "tau_95_tpr": 0.0502,
+          "cohen_d": 3.619
+        }
+      }
+    }
+  },
+  {
+    "experiment": "R1_baseline",
+    "name": "siglip2_base_384__studio_pad",
+    "backbone": "siglip2_base_384",
+    "preprocess_mode": "studio_pad",
+    "composite_score": 0.6947,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.5935,
+        "r5": 0.9099,
+        "r10": 0.963,
+        "mrr10": 0.7262,
+        "phu_kien_r1": 0.7742,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.7045,
+            "r5": 0.9318,
+            "mrr10": 0.8182
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.5636,
+            "r5": 0.9091,
+            "mrr10": 0.7115
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5517,
+            "r5": 0.9425,
+            "mrr10": 0.7059
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.7442,
+            "r5": 0.9535,
+            "mrr10": 0.8391
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.7742,
+            "r5": 0.9677,
+            "mrr10": 0.8594
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.4545,
+            "r5": 0.7818,
+            "mrr10": 0.5817
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.5,
+            "r5": 0.8409,
+            "mrr10": 0.65
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.5946,
+            "r5": 0.9459,
+            "mrr10": 0.7378
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.825,
+        "var_r5": 0.9306,
+        "prod_r1": 0.8556,
+        "mrr10": 0.8702,
+        "drop_t3_vs_t1": 0.375,
+        "phu_kien_var_r1": 0.8889,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 0.975,
+            "var_r5": 1.0,
+            "prod_r1": 0.9833,
+            "mrr10": 0.9861
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.9,
+            "var_r5": 0.9833,
+            "prod_r1": 0.9083,
+            "mrr10": 0.9346
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.6,
+            "var_r5": 0.8083,
+            "prod_r1": 0.675,
+            "mrr10": 0.69
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8889
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.7111,
+            "prod_r1": 0.7111
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.7333,
+            "prod_r1": 0.8222
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.8667,
+            "prod_r1": 0.9111
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.8667
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8667
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.9333,
+            "prod_r1": 0.9556
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8222
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.6759,
+        "ndcg10_hybrid_de": 0.6298,
+        "mrr10": 0.805,
+        "r5_exact": 0.835,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.6105,
+            "ndcg10_hybrid_de": 0.6092,
+            "mrr10": 0.7102
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.7561,
+            "ndcg10_hybrid_de": 0.7124,
+            "mrr10": 0.8295
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.766,
+            "ndcg10_hybrid_de": 0.6996,
+            "mrr10": 0.9396
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.7026,
+            "ndcg10_hybrid_de": 0.6417,
+            "mrr10": 0.8323
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.5443,
+            "ndcg10_hybrid_de": 0.4862,
+            "mrr10": 0.7135
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.505,
+        "var_r5": 0.815,
+        "color_flip_r1": 0.5675,
+        "copy_trap_rate": 0.9975,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.5825,
+            "var_r5": 0.8689,
+            "color_flip_r1": 0.6214
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.4227,
+            "var_r5": 0.7577,
+            "color_flip_r1": 0.5103
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.97,
+          "fpr_at_95_tpr": 0.0167,
+          "tau_95_tpr": 0.6811,
+          "cohen_d": 3.1259
+        },
+        "text_ood": {
+          "auroc": 0.992,
+          "fpr_at_95_tpr": 0.05,
+          "tau_95_tpr": 0.0729,
+          "cohen_d": 3.9074
+        }
+      }
+    }
+  },
+  {
+    "experiment": "2A_preprocess",
+    "name": "zooclaw_fashionsiglip2__tight_fg_studio",
+    "backbone": "zooclaw_fashionsiglip2",
+    "preprocess_mode": "tight_fg_studio",
+    "elapsed_sec": 149.49,
+    "composite_score": 0.6876,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.5242,
+        "r5": 0.8661,
+        "r10": 0.9584,
+        "mrr10": 0.6707,
+        "phu_kien_r1": 0.7419,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.5682,
+            "r5": 0.9318,
+            "mrr10": 0.7288
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.4909,
+            "r5": 0.8364,
+            "mrr10": 0.6367
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5172,
+            "r5": 0.8966,
+            "mrr10": 0.6639
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.6279,
+            "r5": 0.9535,
+            "mrr10": 0.7632
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.7419,
+            "r5": 1.0,
+            "mrr10": 0.8495
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.3636,
+            "r5": 0.7091,
+            "mrr10": 0.5177
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.5,
+            "r5": 0.8182,
+            "mrr10": 0.646
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.5135,
+            "r5": 0.8514,
+            "mrr10": 0.6692
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.8444,
+        "var_r5": 0.9361,
+        "prod_r1": 0.8611,
+        "mrr10": 0.883,
+        "drop_t3_vs_t1": 0.3334,
+        "phu_kien_var_r1": 0.8889,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 0.9917,
+            "var_r5": 1.0,
+            "prod_r1": 0.9917,
+            "mrr10": 0.9944
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.8833,
+            "var_r5": 0.9667,
+            "prod_r1": 0.9,
+            "mrr10": 0.9202
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.6583,
+            "var_r5": 0.8417,
+            "prod_r1": 0.6917,
+            "mrr10": 0.7342
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.9556,
+            "prod_r1": 0.9556
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.7333,
+            "prod_r1": 0.7333
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8667
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.8,
+            "prod_r1": 0.8667
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.8889
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.8667,
+            "prod_r1": 0.8444
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.9333
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.8,
+            "prod_r1": 0.8
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.6818,
+        "ndcg10_hybrid_de": 0.6297,
+        "mrr10": 0.8111,
+        "r5_exact": 0.84,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.5868,
+            "ndcg10_hybrid_de": 0.5939,
+            "mrr10": 0.6667
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.7702,
+            "ndcg10_hybrid_de": 0.7286,
+            "mrr10": 0.8482
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.7789,
+            "ndcg10_hybrid_de": 0.7159,
+            "mrr10": 0.955
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.7072,
+            "ndcg10_hybrid_de": 0.6228,
+            "mrr10": 0.8104
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.5659,
+            "ndcg10_hybrid_de": 0.4871,
+            "mrr10": 0.7752
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.44,
+        "var_r5": 0.77,
+        "color_flip_r1": 0.52,
+        "copy_trap_rate": 0.9975,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.534,
+            "var_r5": 0.8301,
+            "color_flip_r1": 0.6019
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.3402,
+            "var_r5": 0.7062,
+            "color_flip_r1": 0.433
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.9798,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.7976,
+          "cohen_d": 4.5704
+        },
+        "text_ood": {
+          "auroc": 0.9873,
+          "fpr_at_95_tpr": 0.0667,
+          "tau_95_tpr": 0.0503,
+          "cohen_d": 3.6593
+        }
+      }
+    }
+  },
+  {
+    "experiment": "2A_preprocess",
+    "name": "siglip2_base_384__tight_fg_studio",
+    "backbone": "siglip2_base_384",
+    "preprocess_mode": "tight_fg_studio",
+    "elapsed_sec": 145.1,
+    "composite_score": 0.6855,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.5958,
+        "r5": 0.9169,
+        "r10": 0.9746,
+        "mrr10": 0.7271,
+        "phu_kien_r1": 0.7419,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.75,
+            "r5": 0.9318,
+            "mrr10": 0.8366
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.5455,
+            "r5": 0.9455,
+            "mrr10": 0.6911
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5517,
+            "r5": 0.9195,
+            "mrr10": 0.7086
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.6977,
+            "r5": 1.0,
+            "mrr10": 0.8159
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.7419,
+            "r5": 1.0,
+            "mrr10": 0.8387
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.4364,
+            "r5": 0.7455,
+            "mrr10": 0.5739
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.5455,
+            "r5": 0.8864,
+            "mrr10": 0.6784
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.6216,
+            "r5": 0.9459,
+            "mrr10": 0.7549
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.8056,
+        "var_r5": 0.9278,
+        "prod_r1": 0.8306,
+        "mrr10": 0.8565,
+        "drop_t3_vs_t1": 0.3834,
+        "phu_kien_var_r1": 0.8889,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 0.9667,
+            "var_r5": 1.0,
+            "prod_r1": 0.9833,
+            "mrr10": 0.9819
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.8667,
+            "var_r5": 0.9667,
+            "prod_r1": 0.875,
+            "mrr10": 0.9149
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.5833,
+            "var_r5": 0.8167,
+            "prod_r1": 0.6333,
+            "mrr10": 0.6726
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.8667,
+            "prod_r1": 0.9111
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.6667,
+            "prod_r1": 0.6667
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.7333,
+            "prod_r1": 0.8222
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.8,
+            "prod_r1": 0.8667
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.8667
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.8
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.9111,
+            "prod_r1": 0.9111
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.8,
+            "prod_r1": 0.8
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.6687,
+        "ndcg10_hybrid_de": 0.6268,
+        "mrr10": 0.809,
+        "r5_exact": 0.84,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.5877,
+            "ndcg10_hybrid_de": 0.6059,
+            "mrr10": 0.6844
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.7538,
+            "ndcg10_hybrid_de": 0.7064,
+            "mrr10": 0.8392
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.7597,
+            "ndcg10_hybrid_de": 0.715,
+            "mrr10": 0.9396
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.7006,
+            "ndcg10_hybrid_de": 0.6231,
+            "mrr10": 0.8508
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.5418,
+            "ndcg10_hybrid_de": 0.4835,
+            "mrr10": 0.7308
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.5,
+        "var_r5": 0.83,
+        "color_flip_r1": 0.575,
+        "copy_trap_rate": 0.995,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.6019,
+            "var_r5": 0.8786,
+            "color_flip_r1": 0.6505
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.3918,
+            "var_r5": 0.7784,
+            "color_flip_r1": 0.4948
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.9768,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.7182,
+          "cohen_d": 3.6939
+        },
+        "text_ood": {
+          "auroc": 0.991,
+          "fpr_at_95_tpr": 0.05,
+          "tau_95_tpr": 0.0749,
+          "cohen_d": 3.9329
+        }
+      }
+    }
+  },
+  {
+    "experiment": "2A_preprocess",
+    "name": "zooclaw_fashionsiglip2__center_crop",
+    "backbone": "zooclaw_fashionsiglip2",
+    "preprocess_mode": "center_crop",
+    "elapsed_sec": 60.9,
+    "composite_score": 0.6646,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.5242,
+        "r5": 0.8637,
+        "r10": 0.9538,
+        "mrr10": 0.6696,
+        "phu_kien_r1": 0.7419,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.5682,
+            "r5": 0.8636,
+            "mrr10": 0.7195
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.4909,
+            "r5": 0.8727,
+            "mrr10": 0.6378
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5287,
+            "r5": 0.908,
+            "mrr10": 0.6708
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.5814,
+            "r5": 0.9535,
+            "mrr10": 0.7374
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.7419,
+            "r5": 1.0,
+            "mrr10": 0.8468
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.5091,
+            "r5": 0.6909,
+            "mrr10": 0.6118
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.4091,
+            "r5": 0.8636,
+            "mrr10": 0.5933
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.473,
+            "r5": 0.8243,
+            "mrr10": 0.6368
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.7972,
+        "var_r5": 0.9028,
+        "prod_r1": 0.8111,
+        "mrr10": 0.8423,
+        "drop_t3_vs_t1": 0.4167,
+        "phu_kien_var_r1": 0.9333,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 0.975,
+            "var_r5": 1.0,
+            "prod_r1": 0.9833,
+            "mrr10": 0.9861
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.8583,
+            "var_r5": 0.9417,
+            "prod_r1": 0.85,
+            "mrr10": 0.8975
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.5583,
+            "var_r5": 0.7667,
+            "prod_r1": 0.6,
+            "mrr10": 0.6432
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8667
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.6667,
+            "prod_r1": 0.6667
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.7111,
+            "prod_r1": 0.7333
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.8,
+            "prod_r1": 0.7778
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.9333,
+            "prod_r1": 0.9333
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.7333,
+            "prod_r1": 0.7778
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.9111
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8222
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.6795,
+        "ndcg10_hybrid_de": 0.6287,
+        "mrr10": 0.7981,
+        "r5_exact": 0.83,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.5943,
+            "ndcg10_hybrid_de": 0.5928,
+            "mrr10": 0.6868
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.7811,
+            "ndcg10_hybrid_de": 0.7271,
+            "mrr10": 0.8593
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.7726,
+            "ndcg10_hybrid_de": 0.7107,
+            "mrr10": 0.9313
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.6905,
+            "ndcg10_hybrid_de": 0.6248,
+            "mrr10": 0.7804
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.5589,
+            "ndcg10_hybrid_de": 0.4881,
+            "mrr10": 0.733
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.4575,
+        "var_r5": 0.7575,
+        "color_flip_r1": 0.5175,
+        "copy_trap_rate": 1.0,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.5534,
+            "var_r5": 0.8204,
+            "color_flip_r1": 0.5922
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.3557,
+            "var_r5": 0.6907,
+            "color_flip_r1": 0.4381
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.9785,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.7596,
+          "cohen_d": 4.0451
+        },
+        "text_ood": {
+          "auroc": 0.9865,
+          "fpr_at_95_tpr": 0.1,
+          "tau_95_tpr": 0.0463,
+          "cohen_d": 3.651
+        }
+      }
+    }
+  },
+  {
+    "experiment": "R1_baseline",
+    "name": "siglip2_naflex__native",
+    "backbone": "siglip2_naflex",
+    "preprocess_mode": "native",
+    "composite_score": 0.6645,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.5727,
+        "r5": 0.8938,
+        "r10": 0.9607,
+        "mrr10": 0.7118,
+        "phu_kien_r1": 0.7097,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.7045,
+            "r5": 0.8864,
+            "mrr10": 0.8001
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.4727,
+            "r5": 0.9091,
+            "mrr10": 0.6476
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5632,
+            "r5": 0.908,
+            "mrr10": 0.7047
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.6977,
+            "r5": 0.9767,
+            "mrr10": 0.8134
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.7097,
+            "r5": 1.0,
+            "mrr10": 0.8333
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.4909,
+            "r5": 0.7273,
+            "mrr10": 0.6086
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.5227,
+            "r5": 0.8409,
+            "mrr10": 0.6551
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.5405,
+            "r5": 0.9324,
+            "mrr10": 0.7155
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.7833,
+        "var_r5": 0.925,
+        "prod_r1": 0.8167,
+        "mrr10": 0.845,
+        "drop_t3_vs_t1": 0.3666,
+        "phu_kien_var_r1": 0.8889,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 0.9333,
+            "var_r5": 1.0,
+            "prod_r1": 0.9667,
+            "mrr10": 0.9667
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.85,
+            "var_r5": 0.975,
+            "prod_r1": 0.85,
+            "mrr10": 0.9071
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.5667,
+            "var_r5": 0.8,
+            "prod_r1": 0.6333,
+            "mrr10": 0.6611
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.7333,
+            "prod_r1": 0.8667
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.7111,
+            "prod_r1": 0.7111
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.7778
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.8667
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.9111
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.7778
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.8
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8222
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.6623,
+        "ndcg10_hybrid_de": 0.6693,
+        "mrr10": 0.8184,
+        "r5_exact": 0.81,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.5993,
+            "ndcg10_hybrid_de": 0.6013,
+            "mrr10": 0.7765
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.7435,
+            "ndcg10_hybrid_de": 0.7414,
+            "mrr10": 0.8357
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.7528,
+            "ndcg10_hybrid_de": 0.7855,
+            "mrr10": 0.9021
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.687,
+            "ndcg10_hybrid_de": 0.7143,
+            "mrr10": 0.8185
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.5291,
+            "ndcg10_hybrid_de": 0.504,
+            "mrr10": 0.7593
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.4375,
+        "var_r5": 0.7975,
+        "color_flip_r1": 0.4975,
+        "copy_trap_rate": 1.0,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.5194,
+            "var_r5": 0.8689,
+            "color_flip_r1": 0.5728
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.3505,
+            "var_r5": 0.7216,
+            "color_flip_r1": 0.4175
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.9637,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.5923,
+          "cohen_d": 3.2146
+        },
+        "text_ood": {
+          "auroc": 0.9939,
+          "fpr_at_95_tpr": 0.0333,
+          "tau_95_tpr": 0.0737,
+          "cohen_d": 4.2273
+        }
+      }
+    }
+  },
+  {
+    "experiment": "R1_baseline",
+    "name": "moda_fashion_distilled__studio_pad",
+    "backbone": "moda_fashion_distilled",
+    "preprocess_mode": "studio_pad",
+    "composite_score": 0.5936,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.4919,
+        "r5": 0.8337,
+        "r10": 0.9423,
+        "mrr10": 0.6405,
+        "phu_kien_r1": 0.6774,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.4773,
+            "r5": 0.8864,
+            "mrr10": 0.6655
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.4545,
+            "r5": 0.8545,
+            "mrr10": 0.613
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5402,
+            "r5": 0.7816,
+            "mrr10": 0.6518
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.6279,
+            "r5": 0.9302,
+            "mrr10": 0.7585
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.6774,
+            "r5": 0.9677,
+            "mrr10": 0.8172
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.3636,
+            "r5": 0.6545,
+            "mrr10": 0.4952
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.3636,
+            "r5": 0.7955,
+            "mrr10": 0.5407
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.4865,
+            "r5": 0.8919,
+            "mrr10": 0.6573
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.8611,
+        "var_r5": 0.9556,
+        "prod_r1": 0.8944,
+        "mrr10": 0.9059,
+        "drop_t3_vs_t1": 0.3167,
+        "phu_kien_var_r1": 0.8667,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 0.9917,
+            "var_r5": 1.0,
+            "prod_r1": 1.0,
+            "mrr10": 0.9958
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.9167,
+            "var_r5": 0.9833,
+            "prod_r1": 0.9417,
+            "mrr10": 0.952
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.675,
+            "var_r5": 0.8833,
+            "prod_r1": 0.7417,
+            "mrr10": 0.77
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.9333,
+            "prod_r1": 0.9778
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.8667
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.9111
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.8667,
+            "prod_r1": 0.9333
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.8222
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.9111,
+            "prod_r1": 0.9333
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.8889,
+            "prod_r1": 0.9111
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.3849,
+        "ndcg10_hybrid_de": 0.4044,
+        "mrr10": 0.5242,
+        "r5_exact": 0.485,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.5505,
+            "ndcg10_hybrid_de": 0.5641,
+            "mrr10": 0.6842
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.503,
+            "ndcg10_hybrid_de": 0.5005,
+            "mrr10": 0.6785
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.4277,
+            "ndcg10_hybrid_de": 0.4497,
+            "mrr10": 0.6672
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.2744,
+            "ndcg10_hybrid_de": 0.3225,
+            "mrr10": 0.3624
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.1689,
+            "ndcg10_hybrid_de": 0.1852,
+            "mrr10": 0.2288
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.2775,
+        "var_r5": 0.6325,
+        "color_flip_r1": 0.33,
+        "copy_trap_rate": 1.0,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.301,
+            "var_r5": 0.6602,
+            "color_flip_r1": 0.3301
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.2526,
+            "var_r5": 0.6031,
+            "color_flip_r1": 0.3299
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.9906,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.6292,
+          "cohen_d": 4.7188
+        },
+        "text_ood": {
+          "auroc": 0.8256,
+          "fpr_at_95_tpr": 0.6,
+          "tau_95_tpr": 0.0315,
+          "cohen_d": 1.3666
+        }
+      }
+    }
+  },
+  {
+    "experiment": "R1_baseline",
+    "name": "marqo_fashion_siglip__studio_pad",
+    "backbone": "marqo_fashion_siglip",
+    "preprocess_mode": "studio_pad",
+    "composite_score": 0.5692,
+    "metrics": {
+      "suite_a_cross_color": {
+        "r1": 0.5566,
+        "r5": 0.8799,
+        "r10": 0.9561,
+        "mrr10": 0.6905,
+        "phu_kien_r1": 0.7742,
+        "by_category": {
+          "ao-khoac": {
+            "n": 44,
+            "r1": 0.6364,
+            "r5": 0.9545,
+            "mrr10": 0.7703
+          },
+          "ao-so-mi": {
+            "n": 55,
+            "r1": 0.5273,
+            "r5": 0.8909,
+            "mrr10": 0.6658
+          },
+          "ao-thun": {
+            "n": 87,
+            "r1": 0.5517,
+            "r5": 0.931,
+            "mrr10": 0.698
+          },
+          "do-the-thao": {
+            "n": 43,
+            "r1": 0.7674,
+            "r5": 0.9767,
+            "mrr10": 0.8399
+          },
+          "phu-kien": {
+            "n": 31,
+            "r1": 0.7742,
+            "r5": 0.9677,
+            "mrr10": 0.8495
+          },
+          "quan-dai": {
+            "n": 55,
+            "r1": 0.3455,
+            "r5": 0.6545,
+            "mrr10": 0.4941
+          },
+          "quan-short": {
+            "n": 44,
+            "r1": 0.4318,
+            "r5": 0.7727,
+            "mrr10": 0.5989
+          },
+          "vay-dam": {
+            "n": 74,
+            "r1": 0.5541,
+            "r5": 0.9054,
+            "mrr10": 0.6995
+          }
+        }
+      },
+      "suite_b_degraded": {
+        "var_r1": 0.7694,
+        "var_r5": 0.925,
+        "prod_r1": 0.8222,
+        "mrr10": 0.8364,
+        "drop_t3_vs_t1": 0.4334,
+        "phu_kien_var_r1": 0.8444,
+        "by_tier": {
+          "t1_mild": {
+            "n": 120,
+            "var_r1": 0.9667,
+            "var_r5": 1.0,
+            "prod_r1": 1.0,
+            "mrr10": 0.9812
+          },
+          "t2_medium": {
+            "n": 120,
+            "var_r1": 0.8083,
+            "var_r5": 0.9667,
+            "prod_r1": 0.85,
+            "mrr10": 0.885
+          },
+          "t3_hard": {
+            "n": 120,
+            "var_r1": 0.5333,
+            "var_r5": 0.8083,
+            "prod_r1": 0.6167,
+            "mrr10": 0.6429
+          }
+        },
+        "by_category": {
+          "ao-khoac": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.9111
+          },
+          "ao-so-mi": {
+            "n": 45,
+            "var_r1": 0.6667,
+            "prod_r1": 0.6667
+          },
+          "ao-thun": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8889
+          },
+          "do-the-thao": {
+            "n": 45,
+            "var_r1": 0.7778,
+            "prod_r1": 0.8667
+          },
+          "phu-kien": {
+            "n": 45,
+            "var_r1": 0.8444,
+            "prod_r1": 0.9111
+          },
+          "quan-dai": {
+            "n": 45,
+            "var_r1": 0.6667,
+            "prod_r1": 0.7778
+          },
+          "quan-short": {
+            "n": 45,
+            "var_r1": 0.8222,
+            "prod_r1": 0.8
+          },
+          "vay-dam": {
+            "n": 45,
+            "var_r1": 0.7333,
+            "prod_r1": 0.7556
+          }
+        }
+      },
+      "suite_c_vn_text": {
+        "supported": true,
+        "ndcg10_t2i": 0.3862,
+        "ndcg10_hybrid_de": 0.4091,
+        "mrr10": 0.5207,
+        "r5_exact": 0.475,
+        "by_query_type": {
+          "exact_or_partial_name": {
+            "n": 40,
+            "ndcg10_t2i": 0.5313,
+            "ndcg10_hybrid_de": 0.556,
+            "mrr10": 0.6358
+          },
+          "material_occasion": {
+            "n": 40,
+            "ndcg10_t2i": 0.5084,
+            "ndcg10_hybrid_de": 0.5083,
+            "mrr10": 0.694
+          },
+          "multi_attr_descriptive": {
+            "n": 40,
+            "ndcg10_t2i": 0.4244,
+            "ndcg10_hybrid_de": 0.4455,
+            "mrr10": 0.6603
+          },
+          "short_cat_color": {
+            "n": 40,
+            "ndcg10_t2i": 0.2822,
+            "ndcg10_hybrid_de": 0.3268,
+            "mrr10": 0.3693
+          },
+          "unaccented_slang": {
+            "n": 40,
+            "ndcg10_t2i": 0.1849,
+            "ndcg10_hybrid_de": 0.209,
+            "mrr10": 0.244
+          }
+        }
+      },
+      "suite_d_cir": {
+        "supported": true,
+        "var_r1": 0.3175,
+        "var_r5": 0.7175,
+        "color_flip_r1": 0.38,
+        "copy_trap_rate": 1.0,
+        "by_difficulty": {
+          "easy_color": {
+            "n": 206,
+            "var_r1": 0.335,
+            "var_r5": 0.767,
+            "color_flip_r1": 0.3738
+          },
+          "hard_color": {
+            "n": 194,
+            "var_r1": 0.299,
+            "var_r5": 0.6649,
+            "color_flip_r1": 0.3866
+          }
+        }
+      },
+      "suite_e_ood": {
+        "image_ood": {
+          "auroc": 0.9809,
+          "fpr_at_95_tpr": 0.0,
+          "tau_95_tpr": 0.6872,
+          "cohen_d": 3.5861
+        },
+        "text_ood": {
+          "auroc": 0.8381,
+          "fpr_at_95_tpr": 0.6,
+          "tau_95_tpr": 0.0301,
+          "cohen_d": 1.4175
+        }
+      }
+    }
+  }
+]
