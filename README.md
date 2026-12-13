@@ -63,13 +63,20 @@ fashion-multimodal-retrieval/
 
 ### Bước 1: Cài đặt thư viện
 ```bash
-git clone <url-repo>
+git clone https://github.com/hoangtrieusp/fashion-multimodal-retrieval.git
 cd fashion-multimodal-retrieval
 uv sync --python 3.12
 ```
 
-### Bước 2: Đặt file trọng số ONNX
-Các file `.onnx` có dung lượng lớn (~`1.79 GB`) nên không lưu trực tiếp trong Git. Tải 4 file sau từ Hugging Face Model Hub của dự án và đặt vào thư mục `artifacts/onnx/`:
+### Bước 2: Tải file trọng số ONNX (`v1.0.0`)
+Các file `.onnx` có dung lượng lớn (~`1.79 GB`) được lưu tại [GitHub Release `v1.0.0`](https://github.com/hoangtrieusp/fashion-multimodal-retrieval/releases/tag/v1.0.0) thay vì commit trực tiếp vào Git.
+
+Tải nhanh bằng GitHub CLI (`gh`):
+```bash
+gh release download v1.0.0 -R hoangtrieusp/fashion-multimodal-retrieval -p "*.onnx" -D artifacts/onnx
+```
+
+Hoặc tải thủ công 4 file từ trang Release và đặt vào thư mục `artifacts/onnx/`:
 - `wise_ft_a50_vision_fp32.onnx` (`355.7 MB`)
 - `wise_ft_a50_text_fp32.onnx` (`1,077.1 MB`)
 - `moda_vision_fp32.onnx` (`354.5 MB`)
