@@ -69,14 +69,19 @@ uv sync --python 3.12
 ```
 
 ### Bước 2: Tải file trọng số ONNX (`v1.0.0`)
-Các file `.onnx` có dung lượng lớn (~`1.79 GB`) được lưu tại [GitHub Release `v1.0.0`](https://github.com/hoangtrieusp/fashion-multimodal-retrieval/releases/tag/v1.0.0) thay vì commit trực tiếp vào Git.
+Các file `.onnx` có dung lượng lớn (~`1.79 GB`) được lưu tại [Hugging Face Hub (`Ty-one/fashion-multimodal-retrieval`)](https://huggingface.co/Ty-one/fashion-multimodal-retrieval) và bản sao tại [GitHub Release `v1.0.0`](https://github.com/hoangtrieusp/fashion-multimodal-retrieval/releases/tag/v1.0.0).
 
-Tải nhanh bằng GitHub CLI (`gh`):
+Tải nhanh từ Hugging Face Hub:
+```bash
+uv run hf download Ty-one/fashion-multimodal-retrieval --include "artifacts/onnx/*" --local-dir .
+```
+
+Hoặc tải từ GitHub Release bằng GitHub CLI (`gh`):
 ```bash
 gh release download v1.0.0 -R hoangtrieusp/fashion-multimodal-retrieval -p "*.onnx" -D artifacts/onnx
 ```
 
-Hoặc tải thủ công 4 file từ trang Release và đặt vào thư mục `artifacts/onnx/`:
+Hoặc tải thủ công 4 file và đặt vào thư mục `artifacts/onnx/`:
 - `wise_ft_a50_vision_fp32.onnx` (`355.7 MB`)
 - `wise_ft_a50_text_fp32.onnx` (`1,077.1 MB`)
 - `moda_vision_fp32.onnx` (`354.5 MB`)
